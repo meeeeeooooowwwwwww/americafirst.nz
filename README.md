@@ -23,7 +23,7 @@ Then open:
 
 ## Live deployment
 
-Live domain routes are deliberately not included yet. Add the americafirst.nz routes only after local testing is approved.
+`wrangler.jsonc` configures [americafirst.nz](https://americafirst.nz/) as the Cloudflare Worker custom domain. This site is separate from [americafirst.co.nz](https://americafirst.co.nz/).
 
 ## Background video
 
